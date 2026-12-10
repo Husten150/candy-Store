@@ -1,0 +1,4 @@
+import Link from "next/link";
+export function SiteFooter() {
+  return <footer className="footer"><div className="container footer-grid"><div><Link href="/" className="brand footer-brand"><span className="brand-mark">c</span><span>Candy<span>Store</span><small>SHOP HAPPY.</small></span></Link><p>Everyday shopping, made a little more delightful.</p></div><div><b>Customer care</b><Link href="/help">Help centre</Link><Link href="/orders">Track an order</Link><Link href="/returns">Returns</Link></div><div><b>Sell on Candy</b><Link href="/vendor/apply">Become a vendor</Link><Link href="/vendor">Vendor dashboard</Link></div><div><b>Company</b><Link href="/about">About us</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div></div><div className="container footer-bottom">© {new Date().getFullYear()} Candy Store. Made for happy shopping.</div></footer>;
+}
